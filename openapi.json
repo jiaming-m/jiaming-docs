@@ -1,0 +1,13 @@
+{
+  "openapi": "3.0.1",
+  "info": { "title": "Custom Prefix Test API", "version": "1.0.0" },
+  "paths": {
+    "/users": {
+      "get": {
+        "summary": "List users",
+        "description": "Returns all users — verifies custom-prefix OpenAPI resolution.",
+        "responses": { "200": { "description": "OK" } }
+      }
+    }
+  }
+}
