@@ -53,3 +53,5 @@ Install our GitHub app from your [dashboard](https://dashboard.mintlify.com/sett
 
 ### Resources
 - [Mintlify documentation](https://mintlify.com/docs)
+
+Push test 4: root-level non-docs change should NOT trigger an update.
