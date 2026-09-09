@@ -6,6 +6,15 @@
       "get": {
         "summary": "List users",
         "description": "Returns all users — verifies custom-prefix OpenAPI resolution.",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Maximum number of users to return per page.",
+            "required": false,
+            "schema": { "type": "integer", "default": 25 }
+          }
+        ],
         "responses": { "200": { "description": "OK" } }
       }
     }
