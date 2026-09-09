@@ -16,6 +16,14 @@
           "index",
           "quickstart"
         ]
+      },
+      {
+        "group": "API Reference",
+        "pages": [
+          "api-test",
+          "get-user",
+          "delete-user"
+        ]
       }
     ],
     "global": {
