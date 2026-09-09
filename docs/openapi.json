@@ -5,7 +5,16 @@
     "/users": {
       "get": {
         "summary": "List users",
-        "description": "Returns all users — verifies custom-prefix OpenAPI resolution.",
+        "description": "Returns a paginated list of users. Use the `limit` query parameter to control the page size. If you omit `limit`, the API returns up to 25 users per request.",
+        "parameters": [
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "description": "Maximum number of users to return per request. Defaults to 25.",
+            "schema": { "type": "integer", "default": 25 }
+          }
+        ],
         "responses": { "200": { "description": "OK" } }
       }
     }
