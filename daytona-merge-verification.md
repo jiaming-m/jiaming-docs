@@ -1,1 +1,1 @@
-This sentence has a typo.
+This sentence has been manually corrected.
