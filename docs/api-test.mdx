@@ -2,3 +2,11 @@
 title: List Users
 openapi: /openapi.json GET /v1/users
 ---
+
+## Filter by email
+
+Pass an `email` query parameter to return only users whose email address matches exactly. The value must be URL-encoded.
+
+```bash
+curl "https://api.example.com/v1/users?limit=25&email=alice%40example.com"
+```
