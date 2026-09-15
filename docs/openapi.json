@@ -12,7 +12,14 @@
             "in": "query",
             "description": "Maximum number of users to return.",
             "required": false,
-            "schema": { "type": "integer", "default": 50 }
+            "schema": { "type": "integer", "default": 20 }
+          },
+          {
+            "name": "email",
+            "in": "query",
+            "description": "Filter users by exact email address.",
+            "required": false,
+            "schema": { "type": "string", "format": "email" }
           }
         ],
         "responses": {
