@@ -13,6 +13,13 @@
             "description": "Maximum number of users to return.",
             "required": false,
             "schema": { "type": "integer", "default": 50 }
+          },
+          {
+            "name": "status",
+            "in": "query",
+            "description": "Filter users by account status. Use enabled or disabled.",
+            "required": true,
+            "schema": { "type": "string", "enum": ["enabled", "disabled"] }
           }
         ],
         "responses": {

@@ -45,3 +45,11 @@ Before you begin, you must have:
 
   Example: Need help? Reach out to us at [support@yourcompany.com](mailto:support@yourcompany.com).
 </Tip>
+
+## Filter users by status
+
+The status filter is requried when listing users. Set `status=enabled` to retreive enabled accounts or `status=disabled` for disabled accounts.
+
+```http
+GET /v1/users?status=enabled
+```
