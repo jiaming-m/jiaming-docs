@@ -1,0 +1,32 @@
+---
+title: "Glossary"
+description: "Definitions of common terms used across the documentation"
+---
+
+This page defines terms that appear throughout these docs.
+
+## `docs.json`
+
+The configuration file for your documentation site. It controls the site name, colors, logo, and navigation. See the [Introduction](/) for where to start customizing it.
+
+## Endpoint
+
+A specific URL path and HTTP method that the API exposes. For example, `GET /v1/users` lists users and `DELETE /v1/users/{id}` deletes a user. Each endpoint has its own page in the API reference.
+
+## User
+
+The core resource in the API. A user object contains three required fields:
+
+- `id`: The unique identifier for the user.
+- `email`: The user's email address.
+- `createdAt`: When the user was created.
+
+See [List users](/api-test) to retrieve users.
+
+## User ID
+
+The `id` value that uniquely identifies a user. You pass it as a path parameter to endpoints that act on a single user, such as [Get user](/get-user) and [Delete user](/delete-user).
+
+## `limit`
+
+An optional query parameter on [List users](/api-test) that sets the maximum number of users to return. It accepts an integer and defaults to `50`.
