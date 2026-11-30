@@ -1,0 +1,12 @@
+/* Base-repo custom CSS: marker for verifying the site shell in local preview */
+:root {
+  --shell-marker: "base-style-css";
+}
+
+body {
+  border-top: 6px solid #7c3aed;
+}
+
+#navbar {
+  box-shadow: inset 0 -2px 0 #7c3aed;
+}
