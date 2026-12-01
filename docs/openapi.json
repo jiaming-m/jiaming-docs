@@ -1,6 +1,10 @@
 {
   "openapi": "3.0.1",
-  "info": { "title": "Custom Prefix Test API", "version": "1.0.0" },
+  "info": {
+    "title": "Custom Prefix Test API",
+    "version": "1.0.0",
+    "description": "The API allows 240 requests per minute. Requests beyond that limit return HTTP `429 Too Many Requests`."
+  },
   "paths": {
     "/v1/users": {
       "get": {
@@ -26,7 +30,8 @@
                 }
               }
             }
-          }
+          },
+          "429": { "$ref": "#/components/responses/TooManyRequests" }
         }
       }
     },
@@ -51,7 +56,8 @@
                 "schema": { "$ref": "#/components/schemas/User" }
               }
             }
-          }
+          },
+          "429": { "$ref": "#/components/responses/TooManyRequests" }
         }
       },
       "delete": {
@@ -67,12 +73,23 @@
           }
         ],
         "responses": {
-          "204": { "description": "Deleted" }
+          "204": { "description": "Deleted" },
+          "429": { "$ref": "#/components/responses/TooManyRequests" }
         }
       }
     }
   },
   "components": {
+    "responses": {
+      "TooManyRequests": {
+        "description": "Too Many Requests. You exceeded the rate limit of 240 requests per minute.",
+        "content": {
+          "text/plain": {
+            "schema": { "type": "string", "example": "Too Many Requests" }
+          }
+        }
+      }
+    },
     "schemas": {
       "User": {
         "type": "object",
